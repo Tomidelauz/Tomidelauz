@@ -61,12 +61,6 @@ Cada pedido queda guardado en Firebase.
 
 **Sistemas.** Diagnostico, armo y mejoro computadoras. Me manejo con Windows y Linux.
 
-## Código para mirar
-
-**[familyflow](https://github.com/Tomidelauz/familyflow)** &nbsp; Gestor de gastos para una familia, un negocio o una sola persona, con presupuestos, gastos fijos y análisis del mes.
-
-**[familyflow-whatsapp-bot](https://github.com/Tomidelauz/familyflow-whatsapp-bot)** &nbsp; Le escribís "gasté 1500 en supermercado" por WhatsApp y el gasto queda anotado.
-
 <br>
 
 ¿Tenés un trabajo o un proyecto para proponerme? Escribime a **[tomasfdelauz@gmail.com](mailto:tomasfdelauz@gmail.com)**.
