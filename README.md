@@ -21,6 +21,8 @@ La plataforma de un campeonato de automovilismo virtual. Los pilotos bajan los a
 
 Pilotos, carreras y resultados se guardan en una base de datos de Supabase.
 
+**[Abrir la página](https://campeonato-ccv.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/ccv-simracing)
+
 <br clear="both">
 
 <a href="https://nexa-educacion.vercel.app"><img align="right" width="440" src="img/nexa.webp" alt="Página de Nexa Educación en la compu y en el celular"></a>
@@ -30,6 +32,8 @@ Pilotos, carreras y resultados se guardan en una base de datos de Supabase.
 Gestión para docentes: cursos, asistencia, calificaciones y legajos en un solo lugar.
 
 Hecha con Next.js, y se puede instalar en el celular como una app.
+
+**[Abrir la página](https://nexa-educacion.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/nexa-educacion)
 
 <br clear="both">
 
@@ -41,6 +45,20 @@ La web de mi propio estudio, en seis idiomas, con los planes y ejemplos para pro
 
 El logo en 3D se dibuja en vivo con Three.js.
 
+**[Abrir la página](https://ceibostudio.online)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/ceibo-studio)
+
+<br clear="both">
+
+<a href="https://modelobarberia-tienda.vercel.app"><img align="right" width="440" src="img/barberia.webp" alt="Web de muestra para barberías en la compu y en el celular"></a>
+
+### [Barbería modelo](https://modelobarberia-tienda.vercel.app)
+
+Una web de muestra para barberías, con turnos y tienda. El pedido sale armado por WhatsApp.
+
+Para adaptarla a un negocio se edita un solo archivo.
+
+**[Abrir la página](https://modelobarberia-tienda.vercel.app)** &nbsp;·&nbsp; [Ver el código](https://github.com/Tomidelauz/barberia-modelo)
+
 <br clear="both">
 
 <a href="https://pcsolution-booking.vercel.app"><img align="right" width="440" src="img/turnos.webp" alt="Página de turnos de PC Solutions en la compu y en el celular"></a>
@@ -50,6 +68,20 @@ El logo en 3D se dibuja en vivo con Three.js.
 Contás qué le pasa a tu compu y el turno sale armado por WhatsApp.
 
 Cada pedido queda guardado en Firebase.
+
+**[Abrir la página](https://pcsolution-booking.vercel.app)** &nbsp;·&nbsp; [Ver el código](https://github.com/Tomidelauz/turnos-pc-solutions)
+
+<br clear="both">
+
+<a href="https://portafolio-tomas-de-la-uz.vercel.app"><img align="right" width="440" src="img/portafolio.webp" alt="Portafolio de Tomás de la Uz en la compu y en el celular"></a>
+
+### [Portafolio](https://portafolio-tomas-de-la-uz.vercel.app)
+
+Mi página personal. La portada es una computadora en 3D que se abre y muestra sus componentes.
+
+Está modelada con código en Three.js.
+
+**[Abrir la página](https://portafolio-tomas-de-la-uz.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/portafolio)
 
 <br clear="both">
 
