@@ -1,4 +1,4 @@
-<a href="https://portafolio-tomas-de-la-uz.vercel.app">
+<a href="https://tomasdelauz.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/portada-oscura.webp">
     <img src="img/portada-clara.webp" width="100%" alt="Tomás de la Uz, junto a una computadora con forma de T que se abre y muestra sus componentes">
@@ -7,7 +7,7 @@
 
 Trabajo con inteligencia artificial, bases de datos y sistemas. Fundé **[Ceibo Studio](https://ceibostudio.online)**, donde hago páginas web a medida, y **[PC Solutions](https://www.instagram.com/arreglodepc/)**, mi servicio técnico de computadoras en La Plata. Estudio en la Facultad de Informática de la UNLP.
 
-**[Portafolio](https://portafolio-tomas-de-la-uz.vercel.app)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/tomidelauz_/)** &nbsp;·&nbsp; **[tomasfdelauz@gmail.com](mailto:tomasfdelauz@gmail.com)**
+**[Portafolio](https://tomasdelauz.vercel.app)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/tomidelauz_/)** &nbsp;·&nbsp; **[tomasfdelauz@gmail.com](mailto:tomasfdelauz@gmail.com)**
 
 <br>
 
@@ -73,15 +73,15 @@ Cada pedido queda guardado en Firebase.
 
 <br clear="both">
 
-<a href="https://portafolio-tomas-de-la-uz.vercel.app"><img align="right" width="440" src="img/portafolio.webp" alt="Portafolio de Tomás de la Uz en la compu y en el celular"></a>
+<a href="https://tomasdelauz.vercel.app"><img align="right" width="440" src="img/portafolio.webp" alt="Portafolio de Tomás de la Uz en la compu y en el celular"></a>
 
-### [Portafolio](https://portafolio-tomas-de-la-uz.vercel.app)
+### [Portafolio](https://tomasdelauz.vercel.app)
 
 Mi página personal. La portada es una computadora en 3D que se abre y muestra sus componentes.
 
 Está modelada con código en Three.js.
 
-**[Abrir la página](https://portafolio-tomas-de-la-uz.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/portafolio)
+**[Abrir la página](https://tomasdelauz.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/portafolio)
 
 <br clear="both">
 
