@@ -7,7 +7,7 @@
 
 Trabajo con inteligencia artificial, bases de datos y sistemas. Fundé **[Ceibo Studio](https://ceibostudio.online)**, donde hago páginas web a medida, y **[PC Solutions](https://www.instagram.com/arreglodepc/)**, mi servicio técnico de computadoras en La Plata. Estudio en la Facultad de Informática de la UNLP.
 
-**[Portafolio](https://tomasdelauz.vercel.app)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/tomidelauz_/)** &nbsp;·&nbsp; **[tomasfdelauz@gmail.com](mailto:tomasfdelauz@gmail.com)**
+**[Portafolio](https://tomasdelauz.vercel.app)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/tomidelauz_/)** &nbsp;·&nbsp; **[Descargar mi CV](https://github.com/Tomidelauz/portafolio/raw/main/CV-Tomas-de-la-Uz.pdf)** &nbsp;·&nbsp; **[tomasfdelauz@gmail.com](mailto:tomasfdelauz@gmail.com)**
 
 <br>
 
@@ -17,9 +17,9 @@ Trabajo con inteligencia artificial, bases de datos y sistemas. Fundé **[Ceibo 
 
 ### [CCV SimRacing](https://campeonato-ccv.vercel.app)
 
-La plataforma de un campeonato de automovilismo virtual. Los pilotos bajan los autos y siguen las tablas de cada fecha.
+La plataforma de un campeonato de automovilismo virtual. Los pilotos se inscriben, bajan los autos y siguen las tablas de cada fecha.
 
-Pilotos, carreras y resultados se guardan en una base de datos de Supabase.
+Hecha con React y TypeScript. Los datos están en Supabase (PostgreSQL) y los archivos de las skins en Cloudflare R2, con una API propia en Cloudflare Workers.
 
 **[Abrir la página](https://campeonato-ccv.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/ccv-simracing)
 
@@ -31,7 +31,7 @@ Pilotos, carreras y resultados se guardan en una base de datos de Supabase.
 
 Gestión para docentes: cursos, asistencia, calificaciones y legajos en un solo lugar.
 
-Hecha con Next.js, y se puede instalar en el celular como una app.
+Hecha con Next.js y Supabase, y se puede instalar en el celular como una app.
 
 **[Abrir la página](https://nexa-educacion.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/nexa-educacion)
 
@@ -79,7 +79,7 @@ Cada pedido queda guardado en Firebase.
 
 Mi página personal. La portada es una computadora en 3D que se abre y muestra sus componentes.
 
-Está modelada con código en Three.js.
+Está modelada con código en Three.js. Ahí también está mi CV.
 
 **[Abrir la página](https://tomasdelauz.vercel.app)** &nbsp;·&nbsp; [Más sobre el proyecto](https://github.com/Tomidelauz/portafolio)
 
@@ -87,7 +87,7 @@ Está modelada con código en Three.js.
 
 ## Cómo trabajo
 
-**Inteligencia artificial.** Diseño y programo mis páginas con Claude Code. También probé modelos de lenguaje que corren en mi propia PC.
+**Inteligencia artificial.** Diseño y programo mis páginas con Claude Code. También hice correr modelos de lenguaje en mi propia PC.
 
 **Datos.** Guardo la información de mis proyectos en bases de datos: Supabase, que es PostgreSQL, y Firebase.
 
