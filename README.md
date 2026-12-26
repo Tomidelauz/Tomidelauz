@@ -89,7 +89,7 @@ Está modelada con código en Three.js. Ahí también está mi CV.
 
 **Inteligencia artificial.** Diseño y programo mis páginas con Claude Code. También hice correr modelos de lenguaje en mi propia PC.
 
-**Datos.** Guardo la información de mis proyectos en bases de datos: Supabase, que es PostgreSQL, y Firebase.
+**Datos.** Guardo los datos de mis proyectos en Supabase, que es PostgreSQL, y en Firebase. Los archivos van en Cloudflare R2.
 
 **Sistemas.** Diagnostico, armo y mejoro computadoras. Me manejo con Windows y Linux.
 
